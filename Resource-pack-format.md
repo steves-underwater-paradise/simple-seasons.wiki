@@ -33,3 +33,7 @@ There are also default models included in Simple Seasons' default built-in resou
 - `simple_seasons:block/tinted_carpet`
   - Used for Moss Carpets
   - `minecraft:block/carpet` model, with tinting for the entire carpet block
+
+## Example
+
+See the [default built-in resource pack](https://github.com/steves-underwater-paradise/simple-seasons/tree/1.20.x/src/main/resources/resourcepacks/default) for an example of the resource pack format.
